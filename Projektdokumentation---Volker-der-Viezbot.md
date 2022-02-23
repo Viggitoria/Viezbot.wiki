@@ -20,5 +20,5 @@ Zur Erstellung des Datenbankschemas wurde die relationale Datenbank PostgreSQL w
 Vor der Erzeugung der Datenbank wurde zunächst ein ER-Diagramm entworfen, welches die jeweiligen Tabellen und ihre Attribute, sowie Schlüssel und Fremdschlüssel abbildet. Besonders wichtig war dabei die Verknüpfung zwischen der Question- und der Answer-Tabelle, welche in Abbildung 1 zu sehen ist.
  
 ![Viezbot ER Diagram(1)](https://user-images.githubusercontent.com/76204423/155406858-71cb2b32-a26d-44a3-942f-3b981ddd7c43.png)
-<p align = "center>Abbildung 1</p>
+<p align = "center">Abbildung 1</p>
 
