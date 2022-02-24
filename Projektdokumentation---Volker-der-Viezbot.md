@@ -11,7 +11,7 @@ Um die Web-App zu hosten, wurde die Cloud-Plattform [Heroku](https://www.heroku.
 
 ## 3.1. Ruby on Rails Setup
 
-Die Installation und Inbetriebnahme von RoR ist bereits sehr detailliert auf der eigenen [Homepage von RoR](https://guides.rubyonrails.org/v5.0/getting_started.html) beschrieben. Deshalb wird an dieser Stelle lediglich darüber hinaus vorgestellt, wie RoR auf dem Mac installiert werden kann. Am einfachsten und effektivsten geht die Installation mit dem Paketmanager [Homebrew](https://brew.sh). Mit brew install können alle nötigen Abhängigkeit installiert werden, um anschließend genau wie bei Windows auch mit gem install rails RoR zu installieren.
+Die Installation und Inbetriebnahme von RoR ist bereits sehr detailliert auf der eigenen [Homepage von RoR](https://guides.rubyonrails.org/v5.0/getting_started.html) beschrieben. Deshalb wird an dieser Stelle lediglich darüber hinaus vorgestellt, wie RoR auf dem Mac installiert werden kann. Am einfachsten und effektivsten geht die Installation mit dem Paketmanager [Homebrew](https://brew.sh). Mit *brew install* können alle nötigen Abhängigkeit installiert werden, um anschließend genau wie bei Windows auch mit *gem install* rails RoR zu installieren.
 
 ## 3.2. Datenbank
 
